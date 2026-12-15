@@ -37,3 +37,4 @@ main.py        Punto de entrada
 - [CLAUDE.md](CLAUDE.md): convenciones del proyecto (lo leen también los agentes de IA)
 - [TAREAS.md](TAREAS.md): roles, backlog y sprints
 - [BITACORA_IA.md](BITACORA_IA.md): registro del uso crítico de IA
+- [INSTRUCCIONES_IA.md](INSTRUCCIONES_IA.md): prompt con las reglas del proyecto para pegar en ChatGPT

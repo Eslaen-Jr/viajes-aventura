@@ -4,14 +4,16 @@
 | Integrante | Rol Scrum | Módulo asignado |
 |---|---|---|
 | Rafael | _por definir (Líder de Proyecto / Developer)_ | _por definir_ |
-| _Compañera_ | _por definir_ | _por definir_ |
+| Jacky (jackybep) | _por definir_ | _por definir_ |
+| _Nombre_ (munozfran289-boop) | _por definir_ | _por definir_ |
 
 > El Líder de Proyecto coordina, gestiona reuniones de seguimiento y mantiene comunicación con el docente.
 
 **Propuesta de división** (a confirmar entre ambas):
 - **Integrante A:** Destinos y Paquetes turísticos (modelos, repositorios, cálculo de costos, disponibilidad)
-- **Integrante B:** Usuarios, autenticación y Reservas (registro, login con bcrypt, reservas, historial)
-- **Ambas:** esquema de BD, diagrama de clases, BPMN, informe
+- **Integrante B:** Usuarios, autenticación y seguridad (registro, login con bcrypt, validaciones)
+- **Integrante C:** Reservas e historial (reservar paquetes, persistencia de reservas, consulta de historial)
+- **Todos:** esquema de BD, diagrama de clases, casos de uso, BPMN, informe
 
 ## Product Backlog
 Prioridad: Alta / Media / Baja. Estado: Pendiente / En curso / Hecho.

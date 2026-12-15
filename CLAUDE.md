@@ -1,8 +1,11 @@
 # CLAUDE.md — Reglas del proyecto Viajes Aventura
 
-Este archivo lo leen los agentes de IA (Claude Code) de **ambas integrantes del equipo**.
-Dos agentes trabajan sobre este mismo repositorio desde computadores distintos: este archivo,
+Este archivo lo leen los agentes de IA (Claude Code) de los integrantes del equipo (3 personas).
+Varios agentes trabajan sobre este mismo repositorio desde computadores distintos: este archivo,
 `TAREAS.md` y el historial de git son la única forma que tienen de coordinarse.
+
+Una integrante usa ChatGPT, que no lee este archivo: sus reglas están en `INSTRUCCIONES_IA.md`.
+**Si se cambia una regla aquí, actualizar también `INSTRUCCIONES_IA.md`** para que ambas IAs sigan lo mismo.
 
 ## Contexto
 - Evaluación: ES3, Unidad 4, Programación Orientada a Objeto Seguro (INACAP). Enunciado: `docs/TI3V21_U4_ES.pdf`.

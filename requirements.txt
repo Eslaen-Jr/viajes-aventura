@@ -1,0 +1,2 @@
+# Librería oficial (PyPI) para hash seguro de contraseñas
+bcrypt>=4.1

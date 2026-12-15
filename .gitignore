@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Base de datos local (cada integrante genera la suya al ejecutar)
+*.db
+*.sqlite
+*.sqlite3
+
+# Secretos / configuración local
+.env
+.env.*
+!.env.ejemplo
+
+# Editores y sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*
+
+# Claude Code: configuración local de cada integrante
+.claude/settings.local.json

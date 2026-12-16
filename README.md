@@ -34,6 +34,8 @@ main.py        Punto de entrada
 ```
 
 ## Coordinación del equipo
+- **Tablero Trello:** https://trello.com/b/GhqvBFoJ/viajes-aventura-es3-poo-seguro
+- **Líder de Proyecto:** Rafael
 - [CLAUDE.md](CLAUDE.md): convenciones del proyecto (lo leen también los agentes de IA)
 - [TAREAS.md](TAREAS.md): roles, backlog y sprints
 - [BITACORA_IA.md](BITACORA_IA.md): registro del uso crítico de IA

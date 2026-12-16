@@ -1,37 +1,36 @@
 # TAREAS — Planificación ágil (Scrum)
 
 ## Equipo y roles
-| Integrante | Rol Scrum | Módulo asignado |
+Tablero Trello (seguimiento diario): https://trello.com/b/GhqvBFoJ/viajes-aventura-es3-poo-seguro
+
+| Integrante | Rol | Módulo asignado |
 |---|---|---|
-| Rafael | _por definir (Líder de Proyecto / Developer)_ | _por definir_ |
-| Jacky (jackybep) | _por definir_ | _por definir_ |
-| _Nombre_ (munozfran289-boop) | _por definir_ | _por definir_ |
+| Rafael (Eslaen-Jr) | **Líder de Proyecto** / Scrum Master + Developer | A · Destinos y Paquetes + conexión a BD + integración (menú) |
+| Muñoz (munozfran289-boop) | Developer | B · Usuarios, autenticación y seguridad |
+| Jacky (jackybep) | Developer | C · Reservas e historial |
 
-> El Líder de Proyecto coordina, gestiona reuniones de seguimiento y mantiene comunicación con el docente.
+> El Líder de Proyecto coordina, gestiona reuniones de seguimiento, supervisa tareas y mantiene comunicación con el docente.
 
-**Propuesta de división** (a confirmar entre ambas):
-- **Integrante A:** Destinos y Paquetes turísticos (modelos, repositorios, cálculo de costos, disponibilidad)
-- **Integrante B:** Usuarios, autenticación y seguridad (registro, login con bcrypt, validaciones)
-- **Integrante C:** Reservas e historial (reservar paquetes, persistencia de reservas, consulta de historial)
-- **Todos:** esquema de BD, diagrama de clases, casos de uso, BPMN, informe
+**Partes compartidas (todo el equipo):** requerimientos, esquema de BD, diagrama de clases, casos de uso (lidera Muñoz),
+BPMN (paquetes: Rafael; reservas: Jacky), pruebas e informe.
 
 ## Product Backlog
 Prioridad: Alta / Media / Baja. Estado: Pendiente / En curso / Hecho.
 
 | ID | Historia de usuario | Prioridad | Responsable | Estado |
 |---|---|---|---|---|
-| HU-01 | Como administrador quiero registrar destinos para ofrecerlos en paquetes | Alta | | Pendiente |
-| HU-02 | Como administrador quiero modificar y eliminar destinos | Alta | | Pendiente |
-| HU-03 | Como usuario quiero listar los destinos disponibles | Alta | | Pendiente |
-| HU-04 | Como administrador quiero crear paquetes combinando varios destinos con fechas y costos | Alta | | Pendiente |
-| HU-05 | Como usuario quiero consultar la disponibilidad de paquetes | Media | | Pendiente |
-| HU-06 | Como sistema quiero calcular el costo de un paquete según sus destinos | Alta | | Pendiente |
-| HU-07 | Como cliente quiero registrarme en el sistema | Alta | | Pendiente |
-| HU-08 | Como cliente quiero iniciar sesión de forma segura | Alta | | Pendiente |
-| HU-09 | Como cliente quiero reservar un paquete turístico | Alta | | Pendiente |
-| HU-10 | Como cliente quiero consultar mi historial de reservas | Media | | Pendiente |
-| HU-11 | Como sistema quiero validar todos los datos ingresados | Alta | | Pendiente |
-| HU-12 | Como sistema quiero proteger credenciales y datos sensibles | Alta | | Pendiente |
+| HU-01 | Como administrador quiero registrar destinos para ofrecerlos en paquetes | Alta | Rafael | Pendiente |
+| HU-02 | Como administrador quiero modificar y eliminar destinos | Alta | Rafael | Pendiente |
+| HU-03 | Como usuario quiero listar los destinos disponibles | Alta | Rafael | Pendiente |
+| HU-04 | Como administrador quiero crear paquetes combinando varios destinos con fechas y costos | Alta | Rafael | Pendiente |
+| HU-05 | Como usuario quiero consultar la disponibilidad de paquetes | Media | Rafael | Pendiente |
+| HU-06 | Como sistema quiero calcular el costo de un paquete según sus destinos | Alta | Rafael | Pendiente |
+| HU-07 | Como cliente quiero registrarme en el sistema | Alta | Muñoz | Pendiente |
+| HU-08 | Como cliente quiero iniciar sesión de forma segura | Alta | Muñoz | Pendiente |
+| HU-09 | Como cliente quiero reservar un paquete turístico | Alta | Jacky | Pendiente |
+| HU-10 | Como cliente quiero consultar mi historial de reservas | Media | Jacky | Pendiente |
+| HU-11 | Como sistema quiero validar todos los datos ingresados | Alta | Muñoz | Pendiente |
+| HU-12 | Como sistema quiero proteger credenciales y datos sensibles | Alta | Muñoz | Pendiente |
 
 ## Sprints
 ### Sprint 0 — Diseño (fechas: ____ a ____)

@@ -68,4 +68,52 @@ Prioridad: Alta / Media / Baja. Estado: Pendiente / En curso / Hecho.
 ## Avisos entre integrantes
 Notas para coordinar cambios en partes compartidas (más reciente arriba).
 
-- _(vacío)_
+### 2026-12-16 · Rafael → Jacky: revisión del diagrama de clases (`Diagrama-viajes-intermedia.drawio`)
+Buena base: las 4 clases del enunciado, atributos privados, tipos y la tabla intermedia `PaqueteDestino`
+con clave compuesta. En la página 2, el dinero en `int` CLP (sin errores de redondeo de `float`) y
+`hash_contrasena: bytes` para bcrypt están bien. Antes de programar, corregir:
+
+1. **Unificar las dos páginas.** No coinciden:
+
+   | Clase | Página 1 | Página 2 |
+   |---|---|---|
+   | Usuario | tiene `apellido`, falta `hash_contrasena` | tiene `hash_contrasena`, falta `apellido` |
+   | Destino | `nombreDestino`, `costoDestino: float` | `nombre`, `costo_clp: int` |
+   | Reserva | `totalReserva: float` | `total_clp: int` |
+   | PaqueteTuristico | `obtenerCupo()` | `obtenerCupos()` |
+
+   Propuesta: usar la página 2 como base y agregarle `apellido`.
+2. **Atributos que faltan:**
+   - `Usuario.rol` (cliente / administrador): sin él no se puede limitar la gestión de destinos y paquetes al admin.
+   - `Reserva.cantidad_personas` y `Reserva.estado`: sin la cantidad no se descuentan cupos ni se calcula el total.
+     En la página 1 además falta `id_usuario` (no queda registrado quién reservó).
+   - `PaqueteTuristico.nombre`: si no, en la lista de paquetes solo se ve un número.
+3. **La página 1 contradice la relación N a N:** `PaqueteTuristico.destino: str` (un solo destino como texto) y
+   `Reserva.paquete: str`. Deben ser una colección de destinos / una referencia al paquete (`id_paquete`).
+4. **Faltan métodos de negocio** (en la defensa preguntan dónde está la lógica):
+   `PaqueteTuristico.calcular_costo_total() -> int` (requisito explícito del enunciado),
+   `tiene_cupos(cantidad) -> bool`, `descontar_cupos(cantidad)`, `Usuario.es_administrador() -> bool`.
+5. **Nombres:** los setters dicen `set obtenerX(...)` ("obtener" es *get*; debería ser `establecer_x`), y se usa
+   camelCase cuando la regla del proyecto es `snake_case`. Como en Python usamos `@property`, se pueden quitar
+   getters/setters del diagrama y anotar que los atributos se exponen como propiedades. Los constructores no
+   llevan `: void` y deberían mostrar sus parámetros, ej. `Usuario(nombre, apellido, correo, hash_contrasena, rol)`.
+
+**Propuesta corregida:**
+```
+Usuario:          id_usuario, nombre, apellido, correo (único), hash_contrasena: bytes, rol: str
+                  + es_administrador(): bool
+Destino:          id_destino, nombre, descripcion, costo_clp: int
+PaqueteTuristico: id_paquete, nombre, fecha_inicio, fecha_fin, cupos: int, destinos: list[Destino]
+                  + agregar_destino(d), calcular_costo_total(): int,
+                    tiene_cupos(cantidad): bool, descontar_cupos(cantidad)
+Reserva:          id_reserva, id_usuario, id_paquete, fecha_reserva, cantidad_personas: int,
+                  total_clp: int, estado: str
+PaqueteDestino:   id_paquete, id_destino   (solo en la página 2, modelo de BD)
+```
+En la página 1 (dominio), dibujar paquete–destino como **agregación** (PaqueteTuristico ◇— Destino,
+0..\* a 1..\*) y dejar `PaqueteDestino` solo en la página 2 (tablas). Así se distingue el modelo de objetos
+del modelo de datos.
+
+**Siguiente paso (Jacky):** aplicar los cambios y subir el `.drawio` (y un `.png` exportado) a `docs/diagramas/`
+en una rama `jacky/diagrama-clases` con Pull Request, para que quede registrado como su aporte.
+Si no está de acuerdo con algún punto, responder aquí debajo.

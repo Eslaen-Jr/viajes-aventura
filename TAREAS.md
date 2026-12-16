@@ -68,4 +68,10 @@ Prioridad: Alta / Media / Baja. Estado: Pendiente / En curso / Hecho.
 ## Avisos entre integrantes
 Notas para coordinar cambios en partes compartidas (más reciente arriba).
 
-- _(vacío)_
+- **2026-12-16 — Muñoz (Módulo A) → Jacky (esquema de BD): propuesta de tablas para destinos y paquetes**
+  - `destinos` (id, nombre, pais, descripcion, costo INTEGER en pesos)
+  - `paquetes` (id, nombre, fecha_inicio, fecha_fin, cupos_disponibles)
+  - `paquete_destino` (id_paquete → paquetes.id, id_destino → destinos.id): tabla intermedia muchos a muchos
+  - **→ Rafael (Reservas):** los cupos quedan en `paquetes.cupos_disponibles`; reservar debería descontarlos. ¿Te sirve así?
+  - No se podrá eliminar un destino que esté en algún paquete (claves foráneas).
+  - Jacky: si estás de acuerdo, ¿las agregas en `app/datos/conexion.py`? Si prefieres otros nombres o columnas, avísame y adapto mi módulo.

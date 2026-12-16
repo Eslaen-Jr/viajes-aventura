@@ -3,34 +3,47 @@
 ## Equipo y roles
 Tablero Trello (seguimiento diario): https://trello.com/b/GhqvBFoJ/viajes-aventura-es3-poo-seguro
 
-| Integrante | Rol | Módulo asignado |
+| Integrante | Rol | Responsabilidad |
 |---|---|---|
-| Rafael (Eslaen-Jr) | **Líder de Proyecto** / Scrum Master + Developer | A · Destinos y Paquetes + conexión a BD + integración (menú) |
-| Muñoz (munozfran289-boop) | Developer | B · Usuarios, autenticación y seguridad |
-| Jacky (jackybep) | Developer | C · Reservas e historial |
+| Rafael (Eslaen-Jr) | **Líder de Proyecto** / Scrum Master + Developer | Módulo B · Usuarios, autenticación y Reservas (+ integración del menú y entrega) |
+| Muñoz (munozfran289-boop) | Developer | Módulo A · Destinos y Paquetes turísticos |
+| Jacky (jackybep) | Developer | Capa de base de datos (conexión y esquema), diagrama de clases y estructura base |
 
 > El Líder de Proyecto coordina, gestiona reuniones de seguimiento, supervisa tareas y mantiene comunicación con el docente.
 
-**Partes compartidas (todo el equipo):** requerimientos, esquema de BD, diagrama de clases, casos de uso (lidera Muñoz),
-BPMN (paquetes: Rafael; reservas: Jacky), pruebas e informe.
+**Archivos de cada integrante:**
+- **Muñoz:** `app/modelos/destino.py`, `app/modelos/paquete_turistico.py`, `app/datos/repositorio_destinos.py`,
+  `app/datos/repositorio_paquetes.py`, `app/servicios/servicio_paquetes.py`
+- **Rafael:** `app/modelos/usuario.py`, `app/modelos/reserva.py`, `app/datos/repositorio_usuarios.py`,
+  `app/datos/repositorio_reservas.py`, `app/servicios/servicio_autenticacion.py`, `app/servicios/servicio_reservas.py`,
+  `app/servicios/validaciones.py`, `app/ui/`
+- **Jacky:** `app/datos/conexion.py` (esquema de tablas), esqueleto inicial de `app/modelos/`, `main.py`,
+  diagrama de clases en `docs/diagramas/`
+
+**Orden de trabajo:** Jacky entrega primero el diagrama de clases, el esquema de BD y la estructura base;
+Muñoz y Rafael construyen su módulo encima. Si alguien necesita cambiar el esquema o una clase base, lo pide
+en *Avisos entre integrantes* y Jacky lo aplica.
+
+**Partes compartidas (todo el equipo):** requerimientos, casos de uso, BPMN (paquetes: Muñoz; reservas: Rafael),
+pruebas e informe.
 
 ## Product Backlog
 Prioridad: Alta / Media / Baja. Estado: Pendiente / En curso / Hecho.
 
 | ID | Historia de usuario | Prioridad | Responsable | Estado |
 |---|---|---|---|---|
-| HU-01 | Como administrador quiero registrar destinos para ofrecerlos en paquetes | Alta | Rafael | Pendiente |
-| HU-02 | Como administrador quiero modificar y eliminar destinos | Alta | Rafael | Pendiente |
-| HU-03 | Como usuario quiero listar los destinos disponibles | Alta | Rafael | Pendiente |
-| HU-04 | Como administrador quiero crear paquetes combinando varios destinos con fechas y costos | Alta | Rafael | Pendiente |
-| HU-05 | Como usuario quiero consultar la disponibilidad de paquetes | Media | Rafael | Pendiente |
-| HU-06 | Como sistema quiero calcular el costo de un paquete según sus destinos | Alta | Rafael | Pendiente |
-| HU-07 | Como cliente quiero registrarme en el sistema | Alta | Muñoz | Pendiente |
-| HU-08 | Como cliente quiero iniciar sesión de forma segura | Alta | Muñoz | Pendiente |
-| HU-09 | Como cliente quiero reservar un paquete turístico | Alta | Jacky | Pendiente |
-| HU-10 | Como cliente quiero consultar mi historial de reservas | Media | Jacky | Pendiente |
-| HU-11 | Como sistema quiero validar todos los datos ingresados | Alta | Muñoz | Pendiente |
-| HU-12 | Como sistema quiero proteger credenciales y datos sensibles | Alta | Muñoz | Pendiente |
+| HU-01 | Como administrador quiero registrar destinos para ofrecerlos en paquetes | Alta | Muñoz | Pendiente |
+| HU-02 | Como administrador quiero modificar y eliminar destinos | Alta | Muñoz | Pendiente |
+| HU-03 | Como usuario quiero listar los destinos disponibles | Alta | Muñoz | Pendiente |
+| HU-04 | Como administrador quiero crear paquetes combinando varios destinos con fechas y costos | Alta | Muñoz | Pendiente |
+| HU-05 | Como usuario quiero consultar la disponibilidad de paquetes | Media | Muñoz | Pendiente |
+| HU-06 | Como sistema quiero calcular el costo de un paquete según sus destinos | Alta | Muñoz | Pendiente |
+| HU-07 | Como cliente quiero registrarme en el sistema | Alta | Rafael | Pendiente |
+| HU-08 | Como cliente quiero iniciar sesión de forma segura | Alta | Rafael | Pendiente |
+| HU-09 | Como cliente quiero reservar un paquete turístico | Alta | Rafael | Pendiente |
+| HU-10 | Como cliente quiero consultar mi historial de reservas | Media | Rafael | Pendiente |
+| HU-11 | Como sistema quiero validar todos los datos ingresados | Alta | Rafael | Pendiente |
+| HU-12 | Como sistema quiero proteger credenciales y datos sensibles | Alta | Rafael | Pendiente |
 
 ## Sprints
 ### Sprint 0 — Diseño (fechas: ____ a ____)
